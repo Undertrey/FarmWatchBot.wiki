@@ -71,6 +71,7 @@ A program in the process of active development, anyone can suggest adding the ne
 
 # Support me:
 * Watch me
+* Like me
 * Write feedbacks
 * Donation adress ZEC: t1S8HRoMoyhBhwXq6zY5vHwqhd9MHSiHWKv
 
