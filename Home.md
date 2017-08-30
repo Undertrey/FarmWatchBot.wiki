@@ -73,7 +73,7 @@ A program in the process of active development, anyone can suggest adding the ne
 * Watch me
 * Like me
 * Write feedbacks
-* Donation adress ZEC: t1S8HRoMoyhBhwXq6zY5vHwqhd9MHSiHWKv
+* Donation adress ZEC: **t1S8HRoMoyhBhwXq6zY5vHwqhd9MHSiHWKv**
 
 # Contact me:
 Feel fre to contact me for help or support on [facebook](https://www.facebook.com/acrefawn), [telegram](https://t.me/acrefawn), [vk](https://vk.com/acrefawn) or skype: acrefawn.
