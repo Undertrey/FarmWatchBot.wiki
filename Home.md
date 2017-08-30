@@ -17,7 +17,8 @@ A program in the process of active development, anyone can suggest adding the ne
 6. I advise you to delete your old batch file to run the miner. Autorun.bat will create a new one, with the settings that you set in config.bat! Please, check again miner.cfg, miner.bat, config.bat! It is important!
 7. Run autorun.bat and everything works!
 8. Do not forget add autorun.bat shortcut to autorun folder. (WIN+R shell:startup)
-# Telegram instruction (bot for one user)
+
+# Telegram instruction (bot for one user):
 1. [Add a bot to Telegram](https://t.me/ZcashMinerAutorunBot), this bot will send you notifications from your Zcash farm.
 2. [Add another bot](https://t.me/get_id_bot), it will tell you the Chat ID number, write this number in config.bat, in the ChatId field, instead of 000000000. This bot can be deleted, it is no longer needed.
 3. [Download "cURL"](https://goo.gl/b7N6qV). Else you can download from the [cURL site's](https://curl.haxx.se). You need the latest version of Win64 x86_64 7zip with Binary SSL SSH. [What is cURL?](https://en.wikipedia.org/wiki/CURL). Specifically in our case, it is needed to send messages to Telegram, without opening the browser tabs (in the background).
@@ -25,13 +26,15 @@ A program in the process of active development, anyone can suggest adding the ne
 5. In config.bat file type RigName, this is necessary if you want to receive notifications from several farms at once to a Telegram bot in order not to be confused.
 6. Change the value of EnableTelegramNotifications in config.bat file to 1.
 7. The setup is complete, run autorun.bat, everything should work.
-# Telegram instruction (bot for group chat)
+
+# Telegram instruction (bot for group chat):
 0. Read instruction for one user first to understand how it works!
 1. Create group chat. Invite your friens into this group.
 2. Invite Telegram bot by the search, type @ZcashMinerAutorunBot or Zcash Miner Autorun, or add bot to Telegram and use “Add to group” button in bot profile. This bot will send you notifications from your Zcash farm.
 3. Invite another bot @get_id_bot into this group. Write /start@get_id_bot in group chat. Bot will tell you the Chat ID number of this group (starting from “-”), write this number in config.bat, in the ChatId field, instead of 000000000. This bot can be deleted, it is no longer needed.
 4. The setup is complete, run autorun.bat, everything should work.
-# Requirements
+
+# Requirements:
 * Windows 10 Pro x64 Creators Update (on the other not tested, may not work).
 * Names of folders without spaces.
 * All programs for overclocking are installed in standard directories.
@@ -58,7 +61,7 @@ A program in the process of active development, anyone can suggest adding the ne
 * Telegram bot notifications.
 * Running the miner both with .bat or with .exe.
 
- Interesting information
+# Interesting information:
 * [My topic on forum.z.cash (eng)](https://forum.z.cash/t/cmd-zcash-miner-autorun-autorestart-watchdog-for-ewbf-miner/20640)
 * [My post on miningclub (rus)](http://miningclub.info/threads/avtomaticheskij-perezapusk-majnera-bat.313/page-9#post-253327)
 * [My topic on bits.media (rus)](https://forum.bits.media/index.php?/topic/45680-zcash-miner-autorun/)
@@ -72,6 +75,4 @@ A program in the process of active development, anyone can suggest adding the ne
 * Donation adress ZEC: t1S8HRoMoyhBhwXq6zY5vHwqhd9MHSiHWKv
 
 # Contact me:
-Sory for bad English. In case of grammatical errors in program or in this message inform me, please!
-
 Feel fre to contact me for help or support on [facebook](https://www.facebook.com/acrefawn), [telegram](https://t.me/acrefawn), [vk](https://vk.com/acrefawn) or skype: acrefawn.
