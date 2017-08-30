@@ -8,6 +8,24 @@ If you found or corrected the error - write to me in private or leave it on issu
 
 A program in the process of active development, anyone can suggest adding the necessary functions or correcting the error. Everything will be done quickly and at its best! First of all, the program was developed for me and my friends. After checking for stability, it was decided to publish the program, in order to find the vulnerability, fix the errors, add functionality! I will be very grateful for your cooperation!
 
+# Functions:
+* The presence of config.bat for more fine-tuning the program, disabling unnecessary or unwanted functions.
+* Check if the process of the miner is running.
+* Checking the processes of programs for overclocking graphics cards MSI Afterburner, GIGABYTE Xtreme Gaming Engine, ASUS GPU Tweak II, EVGA Precision X.
+* The algorithm by which the program checks for overclocking on video cards, based on the average hash, which the user specified in config.bat.
+* The ability to run and check another miner or any other program (minergate, teamviewer, etc.).
+* Checks the number of connected video cards, based on user data in config.bat.
+* Reboots the miner or computer every 1 hour or every 2 hours, at 12:00, at 00:00 (you can select / disable in config.bat).
+* Reboot the computer for critical errors. The program works on a list of errors that only fixes the computer to reboot.
+* Pause when you disconnect the Internet. Start at connect.
+* Additional pool server support.
+* Double-window verification of the program, protection against double launch.
+* Checking the presence of the necessary files, creates a batch file to run, if it is missing, create miner.cfg if it is missing. Removes unnecessary files on request. Sorts logs into the Logs folder, with the ability to clean it.
+* Maintain your logs in the autorun.log file. Errors, warnings, messages about successful start.
+* Sound notifications in case of error or any other situation requiring attention of the user.
+* Telegram bot notifications.
+* Running the miner both with .bat or with .exe.
+
 # Instruction:
 1. Create an autorun.bat file.
 2. Follow the link at the top of this post, copy the entire script code into the autorun.bat file.
@@ -42,24 +60,6 @@ A program in the process of active development, anyone can suggest adding the ne
 * The presence of .log (the standard name miner.log), the autorun.bat script works on the basis of data in .log. Make sure! You added --log 2 to the batch file to run the miner. You added the name of the .log file to config.bat. .log file is created, copied, opened. If for you these are incomprehensible things, please, do steps 5 and 6 of the instruction.
 * I advise you to disable “User Account Control”.
 * Attention and lack of desire to put your hands into the code yourself, write to me, I will do everything. Then to disassemble, that there was, and that became, it is long and it is not interesting!
-
-# Functions:
-* The presence of config.bat for more fine-tuning the program, disabling unnecessary or unwanted functions.
-* Check if the process of the miner is running.
-* Checking the processes of programs for overclocking graphics cards MSI Afterburner, GIGABYTE Xtreme Gaming Engine, ASUS GPU Tweak II, EVGA Precision X.
-* The algorithm by which the program checks for overclocking on video cards, based on the average hash, which the user specified in config.bat.
-* The ability to run and check another miner or any other program (minergate, teamviewer, etc.).
-* Checks the number of connected video cards, based on user data in config.bat.
-* Reboots the miner or computer every 1 hour or every 2 hours, at 12:00, at 00:00 (you can select / disable in config.bat).
-* Reboot the computer for critical errors. The program works on a list of errors that only fixes the computer to reboot.
-* Pause when you disconnect the Internet. Start at connect.
-* Additional pool server support.
-* Double-window verification of the program, protection against double launch.
-* Checking the presence of the necessary files, creates a batch file to run, if it is missing, create miner.cfg if it is missing. Removes unnecessary files on request. Sorts logs into the Logs folder, with the ability to clean it.
-* Maintain your logs in the autorun.log file. Errors, warnings, messages about successful start.
-* Sound notifications in case of error or any other situation requiring attention of the user.
-* Telegram bot notifications.
-* Running the miner both with .bat or with .exe.
 
 # Interesting information:
 * [My topic on forum.z.cash (eng)](https://forum.z.cash/t/cmd-zcash-miner-autorun-autorestart-watchdog-for-ewbf-miner/20640)
