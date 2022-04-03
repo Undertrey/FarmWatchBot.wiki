@@ -74,6 +74,7 @@ A program in the process of active development, anyone can suggest adding the ne
 * Like me
 * Write feedbacks
 * Donations:
+
 USDT: TDwbaARpdsoD36RpLPSyqxcF3JY8KncajY
 ZEC: t1S8HRoMoyhBhwXq6zY5vHwqhd9MHSiHWKv
 BTC: 1wdJBYkVromPoiYk82JfSGSSVVyFJnenB
